@@ -15032,8 +15032,8 @@
     },
     {
       "path": "source/browser-source.tar.gz",
-      "size_bytes": 28423306,
-      "sha256": "4e937460786bf546b9304aeb843e703c6a14a7600d3fb1d69e8533515b4cd5fe"
+      "size_bytes": 28887368,
+      "sha256": "29da3a87fb4d3405cec5a844521e0cb79c3fb07f86e64b10c4347278cf991fa4"
     },
     {
       "path": "third_party/licenses/alexandria/NOTICE.md",
@@ -16542,8 +16542,8 @@
     },
     {
       "path": "web/design/index.html",
-      "size_bytes": 108130,
-      "sha256": "82d2bdafdbfec823e0bb71a50f44b6f2005d313c142569bf90c40bfc824b40c1"
+      "size_bytes": 108403,
+      "sha256": "9902eecbc9c4641c04ae5f81d93f56c9709b5d3ca564913b0521507a7a94d493"
     },
     {
       "path": "web/design/input-symmetry-worker.js",
@@ -16627,8 +16627,8 @@
     },
     {
       "path": "web/design/offline-manifest.json",
-      "size_bytes": 31220,
-      "sha256": "84218ee74719724113f25405413c74a3dc1d339a5b30b96abc0ddc6557193a28"
+      "size_bytes": 31382,
+      "sha256": "849a964bcf182be46211e5189970b2254c88f8772631367d84d4287f4203e51e"
     },
     {
       "path": "web/design/offline-worker.js",
@@ -19647,8 +19647,13 @@
     },
     {
       "path": "web/design/structure-search.js",
-      "size_bytes": 12666,
-      "sha256": "89de05e49c8c058acd8cdcc3c8f552ff80d701f5b98a504a1250ac1c7f3b8874"
+      "size_bytes": 12881,
+      "sha256": "d10726bbe0f018097d022c56b478733c97bee0e6f4a1493f95afb3532b92bbc0"
+    },
+    {
+      "path": "web/design/structure-search-gateway.js",
+      "size_bytes": 6755,
+      "sha256": "c17494970f2764574357a3185f8cbf2274e7eed6623ebda27d6551d610724d66"
     },
     {
       "path": "web/design/structures.js",
@@ -20089,17 +20094,9 @@
   "public_review": "licenses/public-preview-review.json",
   "source_archive": "source/browser-source.tar.gz",
   "update": {
-    "id": "phonon-safari-progress-20261128",
-    "base_public_commit": "af19340e5c4568681f0f92ee066c8fa755987875",
-    "clean_build_manifest_sha256": "04c86c651aeeca03d1704682f68a87956f7e766e7c892e91df7f00dc2d494dc1",
-    "changed_web_files": [
-      "web/design/offline-manifest.json",
-      "web/design/index.html",
-      "web/design/phonon-job.js"
-    ],
-    "semantic_changes": [
-      "web/design/phonon-job.js"
-    ],
-    "scope": "One semantic app change plus entry URL pin and offline manifest; no numerical assets changed."
+    "id": "alexandria-gateway-search-20261204",
+    "gateway_origin": "https://macer-alexandria-gateway-20261204.dreamy-brush-8519.chatgpt.site",
+    "base_public_commit": "4ab2a143a9c41134e7d82bff3c0048121a09c0e4",
+    "scope": "Alexandria search client and source archive only; existing app assets preserved"
   }
 }
