@@ -1,6 +1,6 @@
 {
   "schema": "macer-offline-shell-v1",
-  "version": "740d4df6182283805ca0f1228400c1e3ac1bdce81d16fdbc383f28e7eeb612e9",
+  "version": "cc5268b112847ed8db5eff329b0c7ff47738b8a1d982bcd1e3dd385647ec9170",
   "assets": [
     {
       "url": "./app.js",
@@ -144,8 +144,8 @@
     },
     {
       "url": "./index.html",
-      "size": 108403,
-      "sha256": "9902eecbc9c4641c04ae5f81d93f56c9709b5d3ca564913b0521507a7a94d493"
+      "size": 108130,
+      "sha256": "82d2bdafdbfec823e0bb71a50f44b6f2005d313c142569bf90c40bfc824b40c1"
     },
     {
       "url": "./input-symmetry-worker.js",
@@ -554,13 +554,8 @@
     },
     {
       "url": "./structure-search.js",
-      "size": 12881,
-      "sha256": "d10726bbe0f018097d022c56b478733c97bee0e6f4a1493f95afb3532b92bbc0"
-    },
-    {
-      "url": "./structure-search-gateway.js",
-      "size": 6755,
-      "sha256": "c17494970f2764574357a3185f8cbf2274e7eed6623ebda27d6551d610724d66"
+      "size": 12666,
+      "sha256": "89de05e49c8c058acd8cdcc3c8f552ff80d701f5b98a504a1250ac1c7f3b8874"
     },
     {
       "url": "./structures.js",
