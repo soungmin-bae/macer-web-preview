@@ -16542,8 +16542,8 @@
     },
     {
       "path": "web/design/index.html",
-      "size_bytes": 108130,
-      "sha256": "82d2bdafdbfec823e0bb71a50f44b6f2005d313c142569bf90c40bfc824b40c1"
+      "size_bytes": 108133,
+      "sha256": "c3cd2f798bf297045f35e48691bb286c769c4871f771e65d51bd99cdd1290ec2"
     },
     {
       "path": "web/design/input-symmetry-worker.js",
@@ -16628,7 +16628,7 @@
     {
       "path": "web/design/offline-manifest.json",
       "size_bytes": 31220,
-      "sha256": "84218ee74719724113f25405413c74a3dc1d339a5b30b96abc0ddc6557193a28"
+      "sha256": "ce300620f23f526fec92d18a2b29095a7cee64e9573f46f4783616758068b2b7"
     },
     {
       "path": "web/design/offline-worker.js",
@@ -16877,13 +16877,18 @@
     },
     {
       "path": "web/design/references/crd-v1.0.1/NOTICE.md",
-      "size_bytes": 825,
-      "sha256": "2ae3f1cb0268e16d5d2723e2f6ae6359512a9d0d09f10f39fec636e60ab6d1a6"
+      "size_bytes": 1029,
+      "sha256": "17ea1dde00b77974372a273dc980f60db23f9be3ad540b902324b8fd1a865dc1"
     },
     {
       "path": "web/design/references/crd-v1.0.1/index.json",
-      "size_bytes": 1517518,
-      "sha256": "2e292791a36d2d717ec5878b6c0e88bb133d43765f6e2ff7bb4253fa0b84200a"
+      "size_bytes": 1517411,
+      "sha256": "265ecf2a93a4e8d66ee777f76c1afab798648b4c92c33bcf07f125e84c4ee3d6"
+    },
+    {
+      "path": "web/design/references/crd-v1.0.1/records/mp-2231.json",
+      "size_bytes": 23499,
+      "sha256": "8e135bc5a01f9e72c67bfcb455e59304dc3442a5618152697f75a2b5d8cc7a1a"
     },
     {
       "path": "web/design/references/crd-v1.0.1/records/mp-10074.json",
@@ -20089,17 +20094,15 @@
   "public_review": "licenses/public-preview-review.json",
   "source_archive": "source/browser-source.tar.gz",
   "update": {
-    "id": "phonon-safari-progress-20261128",
-    "base_public_commit": "af19340e5c4568681f0f92ee066c8fa755987875",
-    "clean_build_manifest_sha256": "04c86c651aeeca03d1704682f68a87956f7e766e7c892e91df7f00dc2d494dc1",
+    "id": "crd-sns-reference-20261206",
+    "scope": "Add the already validated CRD SnS mp-2231 reference to the public static bundle; update help and offline shell identity.",
     "changed_web_files": [
-      "web/design/offline-manifest.json",
+      "web/design/references/crd-v1.0.1/index.json",
+      "web/design/references/crd-v1.0.1/records/mp-2231.json",
+      "web/design/references/crd-v1.0.1/NOTICE.md",
       "web/design/index.html",
-      "web/design/phonon-job.js"
+      "web/design/offline-manifest.json"
     ],
-    "semantic_changes": [
-      "web/design/phonon-job.js"
-    ],
-    "scope": "One semantic app change plus entry URL pin and offline manifest; no numerical assets changed."
+    "base_public_commit": "bac5a994024a1337429fef6ee1e86ccb249aefc1"
   }
 }

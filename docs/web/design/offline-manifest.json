@@ -1,6 +1,6 @@
 {
   "schema": "macer-offline-shell-v1",
-  "version": "cc5268b112847ed8db5eff329b0c7ff47738b8a1d982bcd1e3dd385647ec9170",
+  "version": "8c0eee4936ccc0c40a5d9f52a12500e95e1c60a20a5ef536d10bc1e86164fda5",
   "assets": [
     {
       "url": "./app.js",
@@ -144,8 +144,8 @@
     },
     {
       "url": "./index.html",
-      "size": 108130,
-      "sha256": "82d2bdafdbfec823e0bb71a50f44b6f2005d313c142569bf90c40bfc824b40c1"
+      "size": 108133,
+      "sha256": "c3cd2f798bf297045f35e48691bb286c769c4871f771e65d51bd99cdd1290ec2"
     },
     {
       "url": "./input-symmetry-worker.js",
